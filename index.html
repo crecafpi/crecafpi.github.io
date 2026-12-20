@@ -80,7 +80,7 @@ const $=s=>document.querySelector(s),fmt=n=>Number(n).toLocaleString('pt-BR'),pc
 const cards=(a,t)=>'<div class="grid">'+a.map(x=>`<div class="box"><h3>${x}</h3><p>${t||'Conteúdo a cadastrar'}</p></div>`).join('')+'</div>';
 let D=null,N=0;
 const SIT=['','Em atividade','Paralisada','Extinta'],DEP=['','Federal','Estadual','Municipal','Privada'],LD={0:'Outras áreas rurais',1:'Assentamento',2:'Terra indígena',3:'Quilombola',8:'Povos tradicionais'},OC=['','Prédio próprio','Prédio alugado','Prédio cedido'];
-const LOGO="logomarca.jpg";document.getElementById("lg").src=LOGO;
+const LOGO="logo.jpg";document.getElementById("lg").src="logomarca.jpg";
 const DC={'Dados gerais':['#2E7A1E','#2E7A1E','#fff'],'Matrículas':['#4BAFB4','#1F7479','#1D1D1B'],'Docentes':['#612A11','#612A11','#fff'],'Turmas':['#E9A010','#8A5A00','#1D1D1B'],'Gestores':['#4CAC33','#2E7A1E','#1D1D1B'],'Relação com a comunidade':['#E42320','#B51C19','#fff']};
 const st={me:'',mi:'',m:'',si:'1',dp:'',ld:''};
 const mk=(k,l)=>({k,l});
